@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Storm&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'creepster', cursive;
+}
+
+body{
+    background-image: url(../images/download.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* heading styles */
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0 5px;
+    font-size: 100px;
+}
+
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+main{
+    margin: 250px 0;
+}
+
+/* category styles */
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+    max-width: 1200px;
+
+}
+
+.category{
+    flex: 1;
+    margin: 10px;
+    padding: 20pz;
+    background-color: rgb(255, 255, 255, 0.8);
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0. 2);
+    text-align: center;
+    border-radius: 10px;
+}
+.category h2{
+     font-size: 25px;
+}
+
+.category li{
+    list-style: none;
+}
+
+/* Image styles*/
+.category img{
+    width: 200px;
+}
+
+img{
+    transition: transform 0.23s ease;
+}
+
+img:hover{
+    transform: rotateZ(1.2) rotate(30deg);
+}
+
+.button-and-image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Button styles */
+
+.my-button{
+    background-color: #f8822b;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.my-button{
+     text-decoration: none;
+     color: aliceblue;
+}
+
+.my-button:hover{
+    background-color: #f8822b;
+}
+
+@media screen and (max-width:960px){
+    .container{
+  flex-direction: column;
+  text-align: center;
+    }
+   
+}
